@@ -16,3 +16,4 @@ The launch screen has two options. The Start button launches the application. Th
 
 Upon selecting the Start button, the Skeletal Age Calculator assumes a page containing all the fields necessary to perform the calculation. The purpose of the Calculator is to determine if a child is within the normal size limits for his or her own numerical age by providing an age based on bone measurements. The Calculator only uses the FELS method for calculations. The user can scroll down the form to view more measurements. The Clear Data button clears the form. The Submit button accepts all the measurements and begins the FELS calculation.
 
+

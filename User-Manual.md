@@ -6,5 +6,5 @@ The Skeletal Age Calculator, Version 2.0, is for use by doctors and medical staf
 
 ##**Launch Screen**
 
-[[https://github.com/CMoorman/startScreen.png|alt=start]]
+[[https://github.com/CMoorman/SkeletalGrowthCalculator/blob/prodRelease/Girl:NA.png|alt=start]]
 ![](https://github.com/CMoorman/startScreen.png)
